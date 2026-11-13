@@ -99,6 +99,22 @@ novas são exploratórias, e um segundo revisor externo leu o desenho antes de r
     que a voz fica guardada só até o gabarito; pela emenda 4, ela fica até o fim do E2, e o TCLE do
     experimento real diz isso. a linha de base do E1 passa a sair do `avaliar.py`.
 
+## emendas, antes do teste (18/11/2026)
+
+O que vem acima fica como foi escrito. O teste do E1, que roda em 25/11, muda assim:
+
+12. **vozes sintéticas, não falantes:** os 10 falantes de verdade esperam o parecer do comitê de
+    ética. o teste usa 70 pedidos novos, escritos a partir da lista da banca sem olhar os 30 do
+    piloto, cada um numa das 4 vozes do Piper, com o burburinho a 10 dB. mede a técnica, não a voz
+    da feira.
+13. **as duas condições:** o caminho do app (whisper `small` + lista + regras, no notebook) e o
+    caminho na nuvem (turbo + DeepSeek), nos mesmos 70 áudios. a linha de base segue: as regras sobre
+    a fala certa.
+14. **passou, caiu, inconclusivo:** errado sem aviso, entre os 70, com intervalo de 95% por
+    bootstrap. passou se o intervalo inteiro fica em 10% ou menos; caiu se fica inteiro acima de 10%;
+    inconclusivo se pega os 10%. ao lado, quantos pedidos levaram "?", e a tabela também por voz.
+15. **o E2 não roda neste semestre.** o limiar não muda.
+
 ## termo de consentimento (lido em voz alta)
 
 > Esta é uma pesquisa da UFRPE sobre um aplicativo que transforma áudio de pedido em lista. Você
