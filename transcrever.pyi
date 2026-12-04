@@ -1,9 +1,0 @@
-from _typeshed import Incomplete
-
-def carregar_modelo(model_size: str = 'small'): ...
-
-CONTEXTO: str
-PEDIDO: Incomplete
-
-def extrair_pedido(texto): ...
-def transcrever(model, audio, contexto=...): ...

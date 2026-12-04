@@ -5,4 +5,9 @@
 <!-- routing:start -->
 ## Routing
 
+| File | Description |
+|------|-------------|
+| `e1-celular.md` | E1 · o whisper no celular |
+| `e1.md` | E1 · piloto da bancada técnica |
+| `e2.md` | E2 · piloto simulado |
 <!-- routing:end -->

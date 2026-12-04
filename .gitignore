@@ -1,2 +1,8 @@
 .mypy_cache/
 __pycache__/
+
+# Generated interface stubs — local cache only
+**/*.pyi
+**/*.d.ts
+**/*.dart.api
+**/*.texif
