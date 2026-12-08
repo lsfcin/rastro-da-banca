@@ -1,14 +1,10 @@
 # rastro-da-banca
-> Exemplo excelente dos artefatos tec, flx e exp da disciplina AI4Good: o exemplo oficial do faster-whisper, com entrada e saída trocadas para pedidos de feira, o fluxograma do pedido e os pilotos dos dois experimentos.
+> Exemplo dos artefatos tec, flx e exp de AI4Good: faster-whisper adaptado a pedidos de feira, fluxograma e pilotos.
 > goal: none
 > spec: none
 
-Repositório didático, público. O guia que o usa é
-[`academy/teaching/classes/ai4good/artefatos/3-tecnologia-base.md`](../../academy/teaching/classes/ai4good/artefatos/3-tecnologia-base.md),
-e a folha que o descreve é `artefatos/tec/excelente.md`. A história dos commits é o conteúdo: o
-primeiro é o exemplo oficial, intacto; o segundo é a alteração mínima; o terceiro e o quarto são o
-fluxograma e a arquitetura (`arquitetura.md`, folha `artefatos/flx/excelente.md`); depois vêm o pré-registro
-(`experimentos.md`) e os pilotos (folha `artefatos/exp/excelente.md`). Não reescreva a história.
+Repositório didático público ([3-tecnologia-base.md](../../academy/teaching/classes/ai4good/artefatos/3-tecnologia-base.md); folhas `artefatos/{tec,flx,exp}/excelente.md`).
+A história dos commits é o conteúdo (exemplo oficial → alteração mínima → `arquitetura.md` → `experimentos.md` e pilotos). Nunca reescreva o histórico; veja [README.md](README.md).
 
 <!-- routing:start -->
 ## Routing
